@@ -7,7 +7,7 @@ import pyfiglet
 def intro():
     #from colorama import Fore
     styled_text = pyfiglet.figlet_format('I N F O C U R E', font='slant')
-    print(styled_text, "\t> by Abhay Rastogi | Securing Your Data, Securing Your Future...")
+    print(styled_text, "\t> Vrujahi Suware")
 def auth_failure(text):
 
     '''class Format:
@@ -468,4 +468,5 @@ print()
 option()
 print()
 #text=file()
+
 
